@@ -1,0 +1,10 @@
+{
+  "tasks": {
+    "extract": "deno run --env-file -A src/main.ts"
+  },
+  "nodeModulesDir": "auto",
+  "imports": {
+    "json-stable-stringify": "npm:json-stable-stringify@1.3.0",
+    "@sindresorhus/fnv1a": "npm:@sindresorhus/fnv1a@3.1.0"
+  }
+}
